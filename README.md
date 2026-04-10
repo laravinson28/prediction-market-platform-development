@@ -93,5 +93,6 @@ These platforms leverage **blockchain technology**, ensuring transparency, immut
 
 👉 **[Hire Prediction Market Developers](https://www.fourchain.com/services/prediction-market-platform-development-company)**  
 👉 **[Get a Free Consultation](https://www.fourchain.com/contact-us)**  
+👉 **dApp Development Services: https://github.com/laravinson28/dapp-development-company**
 
 ---
